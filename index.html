@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive calculator built with HTML, CSS and JavaScript for the CodeAlpha Frontend Development Internship.">
+  <title>CodeAlpha Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <header class="calculator__header">
+        <div>
+          <p class="eyebrow">CODEALPHA · FRONTEND PROJECT</p>
+          <h1>Calculator</h1>
+        </div>
+        <span class="status-dot" aria-label="Ready"></span>
+      </header>
+
+      <div class="screen">
+        <p class="screen__hint" id="history" aria-live="polite">Ready for a calculation</p>
+        <input id="display" class="screen__display" type="text" value="0"
+               aria-label="Calculator display" readonly>
+      </div>
+
+      <div class="keys" id="keys">
+        <button class="key key--utility" data-action="clear">AC</button>
+        <button class="key key--utility" data-action="delete" aria-label="Delete last character">DEL</button>
+        <button class="key key--utility" data-value="%">%</button>
+        <button class="key key--operator" data-value="÷">÷</button>
+
+        <button class="key" data-value="7">7</button>
+        <button class="key" data-value="8">8</button>
+        <button class="key" data-value="9">9</button>
+        <button class="key key--operator" data-value="×">×</button>
+
+        <button class="key" data-value="4">4</button>
+        <button class="key" data-value="5">5</button>
+        <button class="key" data-value="6">6</button>
+        <button class="key key--operator" data-value="−">−</button>
+
+        <button class="key" data-value="1">1</button>
+        <button class="key" data-value="2">2</button>
+        <button class="key" data-value="3">3</button>
+        <button class="key key--operator" data-value="+">+</button>
+
+        <button class="key key--utility" data-action="sign">+/−</button>
+        <button class="key" data-value="0">0</button>
+        <button class="key" data-value=".">.</button>
+        <button class="key key--equals" data-action="calculate" aria-label="Calculate result">=</button>
+      </div>
+
+      <footer class="calculator__footer">
+        <span>Keyboard supported</span>
+        <span>HTML · CSS · JavaScript</span>
+      </footer>
+    </section>
+    <p class="credit">Built for the CodeAlpha Frontend Development Internship</p>
+  </main>
+</body>
+</html>
